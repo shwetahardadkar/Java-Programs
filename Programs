@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class CBSECalc {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter Subject1 marks:");
+        float marks = sc.nextFloat();
+        System.out.println("Enter Subject2 marks:");
+        float marks1 = sc.nextFloat();
+        System.out.println("Enter Subject3 marks:");
+        float marks2 = sc.nextFloat();
+        System.out.println("Enter Subject4 marks:");
+        float marks3 = sc.nextFloat();
+        System.out.println("Enter Subject5 marks:");
+        float marks4 = sc.nextFloat();
+        float total = marks + marks1 + marks2 + marks3 + marks4;
+        float percentage = (total/500)*100;
+        System.out.println("Percentage :" +percentage);
+    }
+}
