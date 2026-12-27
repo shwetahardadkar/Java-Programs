@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class CBSECalc {
+public class Programs {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter Subject1 marks:");
